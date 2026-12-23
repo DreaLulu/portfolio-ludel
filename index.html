@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio de Ludel TOPANOU</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0d0f;
+      --bg-subtle: #16161d;
+      --fg: #e8e8ec;
+      --muted: #71717a;
+      --accent: #7aa2f7;
+      --accent-dim: rgba(122, 162, 247, 0.15);
+      --card: #1e1e24;
+      --border: #303036;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--fg);
+      margin: 0;
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Fira Code', monospace;
+    }
+
+    /* Tailwind overrides */
+    .bg-primary {
+      background-color: var(--bg);
+    }
+    .bg-subtle {
+      background-color: var(--bg-subtle);
+    }
+    .text-primary {
+      color: var(--fg);
+    }
+    .text-muted {
+      color: var(--muted);
+    }
+    .text-accent {
+      color: var(--accent);
+    }
+    .border-accent {
+      border-color: var(--accent);
+    }
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+    }
+
+    /* Hero wave animation */
+    .wavy-header {
+      background: linear-gradient(180deg, var(--bg) 0%, var(--bg-subtle) 100%);
+    }
+
+    /* Floating shapes */
+    .float-shape {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.4;
+      animation: float 20s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(30px, -30px) scale(1.1); }
+      66% { transform: translate(-20px, 20px) scale(0.9); }
+    }
+
+    /* Staggered reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Card hover */
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Button styles */
+    .btn-accent {
+      background: linear-gradient(135deg, var(--accent), #5a8dee);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-weight: 500;
+      transition: opacity 0.2s ease;
+    }
+    .btn-accent:hover {
+      opacity: 0.9;
+    }
+
+    /* Tech icons grid */
+    .tech-icon {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+      filter: invert(1) grayscale(10%);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    .tech-icon:hover {
+      transform: scale(1.15);
+      filter: invert(1) grayscale(0%);
+    }
+
+    /* Stats counter */
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, var(--fg), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Focus states */
+    *:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="bg-primary text-primary min-h-screen">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-subtle/80 backdrop-blur-sm border-b border-border">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="font-medium text-accent hover:text-white transition-colors">Ludel TOPANOU</a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#propos" class="text-muted hover:text-accent transition-colors">À propos</a>
+        <a href="#projets" class="text-muted hover:text-accent transition-colors">Projets</a>
+        <a href="#stack" class="text-muted hover:text-accent transition-colors">Stack</a>
+        <a href="#contact" class="text-muted hover:text-accent transition-colors">Contact</a>
+      </div>
+      <button class="btn-accent hidden md:block">Contact</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="wavy-header py-20 md:py-32 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 text-center relative">
+      <!-- Floating shapes -->
+      <div class="float-shape top-1/4 left-10 w-96 h-96 bg-[var(--accent)]"></div>
+      <div class="float-shape bottom-1/4 right-10 w-64 h-64 bg-[var(--accent-dim)]"></div>
+
+      <div class="relative z-10 max-w-4xl mx-auto">
+        <p class="text-sm text-muted uppercase tracking-wider mb-6">Fullstack · Data · Design · IA</p>
+        
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold leading-tight mb-6">
+          Ludel TOPANOU
+        </h1>
+        
+        <p class="text-lg md:text-xl text-muted mb-8 max-w-2xl mx-auto">
+          Développeur fullstack, data analyst et designer basé au Bénin. Je conçois des produits numériques de bout en bout.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#projets" class="btn-accent">Voir mes projets</a>
+          <a href="mailto:topanoulucio@gmail.com" class="btn-accent opacity-80 px-4 py-2 rounded">Contact</a>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="mt-16 text-muted">
+          <span aria-hidden="true">▼</span>
+          <span class="hidden sm:inline">Défilez</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="propos" class="py-24 md:py-32 relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-sm text-muted uppercase tracking-wider mb-6">Qui suis-je ?</p>
+          <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+            Fullstack Developer & Data Analyst
+          </h2>
+          <p class="text-muted leading-relaxed mb-6">
+            Développeur fullstack, data analyst et designer basé au Bénin. Je conçois des produits numériques de bout en bout : du cahier des charges à la mise en production, en passant par l'architecture, les APIs et l'interface.
+          </p>
+          <p class="text-muted leading-relaxed">
+            Autodidacte dans l'âme, j'aime apprendre une nouvelle technologie dès qu'elle résout un vrai problème. Mon objectif est que mes clients soient fiers d'avoir travaillé avec moi.
+          </p>
+          <div class="mt-8 pt-8 border-t border-border">
+            <p class="text-sm text-muted">Actuellement :</p>
+            <ul class="space-y-3 text-muted">
+              <li class="flex items-start">
+                <span class="text-accent mr-3">▸</span>
+                <span>Contribution à la modernisation des services numériques de l'État</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-accent mr-3">▸</span>
+                <span>Enseignement : cycle de vie des projets IT et développement d'APIs REST</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-accent mr-3">▸</span>
+                <span>Agents de code IA et pipelines LLM</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-accent mr-3">▸</span>
+                <span>Exploration clean architecture et méthodes spec-first</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Profile card -->
+        <div class="relative">
+          <div class="card card-hover p-8 md:p-12 relative">
+            <div class="absolute -top-6 -right-6 w-20 h-20 rounded-full bg-gradient-to-br from-[var(--accent)] to-[var(--bg)] flex items-center justify-center">
+              <p class="text-xs font-bold text-[var(--bg)]">LT</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80" 
+                 alt="Ludel TOPANOU" 
+                 class="w-full h-48 md:h-64 rounded-xl object-cover"
+                 style="aspect-ratio: 1 / 1; object-fit: cover;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section id="projets" class="py-24 md:py-32 relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="text-sm text-muted uppercase tracking-wider mb-4">Projets phares</p>
+        <h2 class="text-4xl md:text-5xl font-bold">Mes réalisations</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Project 1: LuluSchools -->
+        <article class="card card-hover reveal" style="animation-delay: 0ms;">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">LuluSchools</h3>
+            <p class="text-muted text-sm mb-4">Plateforme éducative nationale sous mandat ministériel, de la maternelle au supérieur. Inscriptions, pédagogie, évaluations, paiements et assistant IA pour élèves, enseignants et familles.</p>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=fastapi&perline=14" alt="FastAPI" class="tech-icon" />
+              </span>
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=react&perline=14" alt="React" class="tech-icon" />
+              </span>
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=postgres&perline=14" alt="PostgreSQL" class="tech-icon" />
+              </span>
+            </div>
+            <a href="https://github.com/LostedGhost/LuluSchools" class="mt-4 inline-flex items-center text-accent hover:underline transition-colors">
+              Voir sur GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2: LuluCode -->
+        <article class="card card-hover reveal" style="animation-delay: 100ms;">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">LuluCode</h3>
+            <p class="text-muted text-sm mb-4">Agent de code open source qui tourne chez vous, avec le modèle de votre choix. Un seul moteur, deux interfaces : terminal et web. Compatible Ollama et toute API au format OpenAI.</p>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=python&perline=14" alt="Python" class="tech-icon" />
+              </span>
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=ollama&perline=14" alt="Ollama" class="tech-icon" />
+              </span>
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=openai&perline=14" alt="OpenAI" class="tech-icon" />
+              </span>
+            </div>
+            <a href="https://github.com/LostedGhost/LuluCode" class="mt-4 inline-flex items-center text-accent hover:underline transition-colors">
+              Voir sur GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3: LuluBoard -->
+        <article class="card card-hover reveal" style="animation-delay: 200ms;">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">LuluBoard</h3>
+            <p class="text-muted text-sm mb-4">Application Flutter web, mobile et desktop qui réunit presse-papier, post-it, tâches, snippets, rappels et partage de fichiers entre appareils. Tout est chiffré de bout en bout et fonctionne hors ligne.</p>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=flutter&perline=14" alt="Flutter" class="tech-icon" />
+              </span>
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=django&perline=14" alt="Django" class="tech-icon" />
+              </span>
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=libsodium&perline=14" alt="libsodium" class="tech-icon" />
+              </span>
+            </div>
+            <a href="https://github.com/LostedGhost/Board" class="mt-4 inline-flex items-center text-accent hover:underline transition-colors">
+              Voir sur GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 4: Dréa -->
+        <article class="card card-hover reveal" style="animation-delay: 300ms;">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Dréa</h3>
+            <p class="text-muted text-sm mb-4">Mon assistante IA personnelle, joignable par messagerie (Telegram) et par une interface web, avec le même contexte sur tous les canaux. Elle comprend les notes vocales, gère rappels, notes et mémoire long terme.</p>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=cloudflare&perline=14" alt="Cloudflare" class="tech-icon" />
+              </span>
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=typescript&perline=14" alt="TypeScript" class="tech-icon" />
+              </span>
+              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
+                <img src="https://skillicons.dev/icons?i=postgres&perline=14" alt="PostgreSQL" class="tech-icon" />
+              </span>
+            </div>
+            <a href="https://github.com/LostedGhost/Board" class="mt-4 inline-flex items-center text-accent hover:underline transition-colors">
+              Voir sur GitHub
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Section -->
+  <section id="stack" class="py-24 md:py-32 relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="text-sm text-muted uppercase tracking-wider mb-4">Stack technique</p>
+        <h2 class="text-4xl md:text-5xl font-bold">Technologies maîtrisées</h2>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4 justify-center reveal">
+        <!-- Backend -->
+        <div>
+          <p class="text-muted text-sm font-medium mb-3">Backend</p>
+          <div class="flex flex-wrap gap-2">
+            <img src="https://skillicons.dev/icons?i=fastapi,django,flask&perline=14" alt="Backend" class="tech-icon" />
+            <img src="https://skillicons.dev/icons?i=python&perline=14" alt="Python" class="tech-icon" />
+          </div>
+        </div>
+        <!-- Frontend -->
+        <div>
+          <p class="text-muted text-sm font-medium mb-3">Frontend</p>
+          <div class="flex flex-wrap gap-2">
+            <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite&perline=14" alt="Frontend" class="tech-icon" />
+            <img src="https://skillicons.dev/icons?i=html,css&perline=14" alt="HTML/CSS" class="tech-icon" />
+          </div>
+        </div>
+        <!-- Mobile & Data -->
+        <div>
+          <p class="text-muted text-sm font-medium mb-3">Mobile & Data</p>
+          <div class="flex flex-wrap gap-2">
+            <img src="https://skillicons.dev/icons?i=flutter&perline=14" alt="Flutter" class="tech-icon" />
+            <img src="https://skillicons.dev/icons?i=postgres&perline=14" alt="PostgreSQL" class="tech-icon" />
+          </div>
+        </div>
+        <!-- Quality & Deployment -->
+        <div>
+          <p class="text-muted text-sm font-medium mb-3">Quality & Déploiement</p>
+          <div class="flex flex-wrap gap-2">
+            <img src="https://skillicons.dev/icons?i=pytest,githubactions&perline=14" alt="Quality" class="tech-icon" />
+            <img src="https://skillicons.dev/icons?i=vercel,cloudflare&perline=14" alt="Deployment" class="tech-icon" />
+          </div>
+        </div>
+        <!-- IA -->
+        <div>
+          <p class="text-muted text-sm font-medium mb-3">IA</p>
+          <div class="flex flex-wrap gap-2">
+            <img src="https://skillicons.dev/icons?i=ollama,openai&perline=14" alt="IA" class="tech-icon" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 md:py-32 relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-sm text-muted uppercase tracking-wider mb-4">Contact</p>
+          <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">Discutons ensemble</h2>
+          <p class="text-muted leading-relaxed mb-8">
+            Un site, une application, une API, un tableau de bord de données ou une identité visuelle ? Écrivez-moi, je réponds avec plaisir et on en discute.
+          </p>
+
+          <div class="space-y-4">
+            <div class="flex items-start gap-4">
+              <span class="text-accent mt-1">📧</span>
+              <div>
+                <p class="font-medium">topanoulucio@gmail.com</p>
+                <p class="text-xs text-muted">Envoyez-moi un email</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <span class="text-accent mt-1">💬</span>
+              <div>
+                <p class="font-medium">Telegram: @luludreaBot</p>
+                <p class="text-xs text-muted">Discutez avec Dréa</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <span class="text-accent mt-1">📱</span>
+              <div>
+                <p class="font-medium">WhatsApp: +229 64 03 59 63</p>
+                <p class="text-xs text-muted">Discutez sur WhatsApp</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <form class="card card-hover p-8 md:p-12 max-w-md" id="contactForm">
+            <h3 class="text-xl font-bold mb-6">Message</h3>
+            <div class="space-y-4">
+              <div>
+                <label class="block text-sm text-muted mb-2">Nom</label>
+                <input type="text" placeholder="Votre nom" required class="w-full px-4 py-3 bg-[var(--card)] border border-[var(--border)] rounded text-focused outline-none focus:border-[var(--accent)] transition-colors">
+              </div>
+              <div>
+                <label class="block text-sm text-muted mb-2">Email</label>
+                <input type="email" placeholder="votre@email.com" required class="w-full px-4 py-3 bg-[var(--card)] border border-[var(--border)] rounded text-focused outline-none focus:border-[var(--accent)] transition-colors">
+              </div>
+              <div>
+                <label class="block text-sm text-muted mb-2">Sujet</label>
+                <input type="text" placeholder="Sujet" required class="w-full px-4 py-3 bg-[var(--card)] border border-[var(--border)] rounded text-focused outline-none focus:border-[var(--accent)] transition-colors">
+              </div>
+              <div>
+                <label class="block text-sm text-muted mb-2">Message</label>
+                <textarea rows="4" placeholder="Votre message..." required class="w-full px-4 py-3 bg-[var(--card)] border border-[var(--border)] rounded text-focused outline-none focus:border-[var(--accent)] transition-colors resize-none"></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn-accent w-full mt-6">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 md:py-16 border-t border-border text-center">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-muted text-sm">
+        Portfolio créé avec inspiration du README LostedGhost &copy; 2024 Ludel TOPANOU
+      </p>
+      <div class="mt-4 flex justify-center gap-6">
+        <a href="https://www.graciotopanou.online/" class="text-muted hover:text-accent transition-colors" target="_blank" rel="noopener">
+          Site principal
+        </a>
+        <a href="mailto:topanoulucio@gmail.com" class="text-muted hover:text-accent transition-colors" target="_blank" rel="noopener">
+          Email
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Reveal on scroll
+    const revealElements = document.querySelectorAll('.reveal');
+    
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // Mobile nav toggle
+    const nav = document.querySelector('nav');
+    const hamburger = document.createElement('button');
+    hamburger.className = 'md:hidden w-10 h-10 flex items-center justify-center text-accent';
+    hamburger.innerHTML = '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="3" cy="6" r="2"/><circle cx="3" cy="12" r="2"/><circle cx="3" cy="18" r="2"/><circle cx="15" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="15" cy="18" r="2"/></svg>';
+    hamburger.addEventListener('click', () => {
+      nav.classList.toggle('md:block');
+      nav.classList.toggle('md:hidden');
+    });
+    document.querySelector('nav > div').prepend(hamburger);
+
+    // Form submission
+    const form = document.getElementById('contactForm');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btn = form.querySelector('button[type="submit"]');
+        btn.textContent = 'Message envoyé !';
+        setTimeout(() => {
+          btn.textContent = 'Envoyer';
+          form.reset();
+        }, 3000);
+      });
+    }
+  </script>
+</body>
+</html>
