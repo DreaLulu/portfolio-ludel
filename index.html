@@ -104,11 +104,12 @@
     /* Button styles */
     .btn-accent {
       background: linear-gradient(135deg, var(--accent), #5a8dee);
-      color: white;
+      color: #0d0d0f;
       padding: 12px 24px;
       border-radius: 4px;
       font-weight: 500;
       transition: opacity 0.2s ease;
+      border: 1px solid var(--accent);
     }
     .btn-accent:hover {
       opacity: 0.9;
@@ -234,7 +235,7 @@
         <div class="relative">
           <div class="card card-hover p-8 md:p-12 relative">
             <div class="absolute -top-6 -right-6 w-20 h-20 rounded-full bg-gradient-to-br from-[var(--accent)] to-[var(--bg)] flex items-center justify-center">
-              <p class="text-xs font-bold text-[var(--bg)]">LT</p>
+              <p class="text-xs font-bold text-[var(--fg)]">LT</p>
             </div>
             <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80" 
                  alt="Ludel TOPANOU" 
