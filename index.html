@@ -157,7 +157,7 @@
         <a href="#stack" class="text-muted hover:text-accent transition-colors">Stack</a>
         <a href="#contact" class="text-muted hover:text-accent transition-colors">Contact</a>
       </div>
-      <button class="btn-accent hidden md:block">Contact</button>
+      <a href="#contact" class="btn-accent hidden md:block">Contact</a>
     </div>
   </nav>
 
@@ -234,13 +234,7 @@
         <!-- Profile card -->
         <div class="relative">
           <div class="card card-hover p-8 md:p-12 relative">
-            <div class="absolute -top-6 -right-6 w-20 h-20 rounded-full bg-[rgba(15,15,15,0.8)] backdrop-blur flex items-center justify-center">
-              <p class="text-xs font-bold text-white">LT</p>
-            </div>
-            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80" 
-                 alt="Ludel TOPANOU" 
-                 class="w-full h-48 md:h-64 rounded-xl object-cover"
-                 style="aspect-ratio: 1 / 1; object-fit: cover;">
+            <p class="h-48 md:h-64 flex items-center justify-center text-7xl font-bold text-accent" aria-hidden="true">LT</p>
           </div>
         </div>
       </div>
@@ -261,16 +255,10 @@
           <div class="p-6">
             <h3 class="text-xl font-bold mb-2">LuluSchools</h3>
             <p class="text-muted text-sm mb-4">Plateforme éducative nationale sous mandat ministériel, de la maternelle au supérieur. Inscriptions, pédagogie, évaluations, paiements et assistant IA pour élèves, enseignants et familles.</p>
-            <div class="grid grid-cols-2 gap-2 text-xs">
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=fastapi&perline=14" alt="FastAPI" class="tech-icon" />
-              </span>
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=react&perline=14" alt="React" class="tech-icon" />
-              </span>
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=postgres&perline=14" alt="PostgreSQL" class="tech-icon" />
-              </span>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">FastAPI</span>
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">React</span>
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">PostgreSQL</span>
             </div>
             <a href="https://github.com/LostedGhost/LuluSchools" class="mt-4 inline-flex items-center text-accent hover:underline transition-colors">
               Voir sur GitHub
@@ -283,16 +271,10 @@
           <div class="p-6">
             <h3 class="text-xl font-bold mb-2">LuluCode</h3>
             <p class="text-muted text-sm mb-4">Agent de code open source qui tourne chez vous, avec le modèle de votre choix. Un seul moteur, deux interfaces : terminal et web. Compatible Ollama et toute API au format OpenAI.</p>
-            <div class="grid grid-cols-2 gap-2 text-xs">
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=python&perline=14" alt="Python" class="tech-icon" />
-              </span>
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=ollama&perline=14" alt="Ollama" class="tech-icon" />
-              </span>
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=openai&perline=14" alt="OpenAI" class="tech-icon" />
-              </span>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Python</span>
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Ollama</span>
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">OpenAI</span>
             </div>
             <a href="https://github.com/LostedGhost/LuluCode" class="mt-4 inline-flex items-center text-accent hover:underline transition-colors">
               Voir sur GitHub
@@ -305,16 +287,10 @@
           <div class="p-6">
             <h3 class="text-xl font-bold mb-2">LuluBoard</h3>
             <p class="text-muted text-sm mb-4">Application Flutter web, mobile et desktop qui réunit presse-papier, post-it, tâches, snippets, rappels et partage de fichiers entre appareils. Tout est chiffré de bout en bout et fonctionne hors ligne.</p>
-            <div class="grid grid-cols-2 gap-2 text-xs">
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=flutter&perline=14" alt="Flutter" class="tech-icon" />
-              </span>
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=django&perline=14" alt="Django" class="tech-icon" />
-              </span>
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=libsodium&perline=14" alt="libsodium" class="tech-icon" />
-              </span>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Flutter</span>
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Django</span>
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">libsodium</span>
             </div>
             <a href="https://github.com/LostedGhost/Board" class="mt-4 inline-flex items-center text-accent hover:underline transition-colors">
               Voir sur GitHub
@@ -327,19 +303,13 @@
           <div class="p-6">
             <h3 class="text-xl font-bold mb-2">Dréa</h3>
             <p class="text-muted text-sm mb-4">Mon assistante IA personnelle, joignable par messagerie (Telegram) et par une interface web, avec le même contexte sur tous les canaux. Elle comprend les notes vocales, gère rappels, notes et mémoire long terme.</p>
-            <div class="grid grid-cols-2 gap-2 text-xs">
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=cloudflare&perline=14" alt="Cloudflare" class="tech-icon" />
-              </span>
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=typescript&perline=14" alt="TypeScript" class="tech-icon" />
-              </span>
-              <span class="px-2 py-1 rounded bg-[var(--accent-dim)]">
-                <img src="https://skillicons.dev/icons?i=postgres&perline=14" alt="PostgreSQL" class="tech-icon" />
-              </span>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Cloudflare</span>
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">TypeScript</span>
+              <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">PostgreSQL</span>
             </div>
-            <a href="https://github.com/LostedGhost/Board" class="mt-4 inline-flex items-center text-accent hover:underline transition-colors">
-              Voir sur GitHub
+            <a href="https://t.me/luludreaBot" class="mt-4 inline-flex items-center text-accent hover:underline transition-colors">
+              Discuter avec Dréa
             </a>
           </div>
         </article>
@@ -360,39 +330,51 @@
         <div>
           <p class="text-muted text-sm font-medium mb-3">Backend</p>
           <div class="flex flex-wrap gap-2">
-            <img src="https://skillicons.dev/icons?i=fastapi,django,flask&perline=14" alt="Backend" class="tech-icon" />
-            <img src="https://skillicons.dev/icons?i=python&perline=14" alt="Python" class="tech-icon" />
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Python</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">FastAPI</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Django / DRF</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">SQLAlchemy</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">PostgreSQL</span>
           </div>
         </div>
         <!-- Frontend -->
         <div>
           <p class="text-muted text-sm font-medium mb-3">Frontend</p>
           <div class="flex flex-wrap gap-2">
-            <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite&perline=14" alt="Frontend" class="tech-icon" />
-            <img src="https://skillicons.dev/icons?i=html,css&perline=14" alt="HTML/CSS" class="tech-icon" />
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">React</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Next.js</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">TypeScript</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Tailwind CSS</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Vite</span>
           </div>
         </div>
         <!-- Mobile & Data -->
         <div>
-          <p class="text-muted text-sm font-medium mb-3">Mobile & Data</p>
+          <p class="text-muted text-sm font-medium mb-3">Mobile &amp; Data</p>
           <div class="flex flex-wrap gap-2">
-            <img src="https://skillicons.dev/icons?i=flutter&perline=14" alt="Flutter" class="tech-icon" />
-            <img src="https://skillicons.dev/icons?i=postgres&perline=14" alt="PostgreSQL" class="tech-icon" />
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Flutter / Dart</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Analyse et visualisation de données</span>
           </div>
         </div>
         <!-- Quality & Deployment -->
         <div>
-          <p class="text-muted text-sm font-medium mb-3">Quality & Déploiement</p>
+          <p class="text-muted text-sm font-medium mb-3">Qualité &amp; Déploiement</p>
           <div class="flex flex-wrap gap-2">
-            <img src="https://skillicons.dev/icons?i=pytest,githubactions&perline=14" alt="Quality" class="tech-icon" />
-            <img src="https://skillicons.dev/icons?i=vercel,cloudflare&perline=14" alt="Deployment" class="tech-icon" />
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">pytest</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">GitHub Actions</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Cloudflare Workers</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Render</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Vercel</span>
           </div>
         </div>
         <!-- IA -->
         <div>
           <p class="text-muted text-sm font-medium mb-3">IA</p>
           <div class="flex flex-wrap gap-2">
-            <img src="https://skillicons.dev/icons?i=ollama,openai&perline=14" alt="IA" class="tech-icon" />
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Pipelines LLM</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Agents</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">RAG avec pgvector</span>
+            <span class="px-3 py-1 rounded bg-[var(--accent-dim)] text-xs">Ollama</span>
           </div>
         </div>
       </div>
@@ -414,50 +396,30 @@
             <div class="flex items-start gap-4">
               <span class="text-accent mt-1">📧</span>
               <div>
-                <p class="font-medium">topanoulucio@gmail.com</p>
+                <p class="font-medium"><a href="mailto:topanoulucio@gmail.com" class="hover:underline">topanoulucio@gmail.com</a></p>
                 <p class="text-xs text-muted">Envoyez-moi un email</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
               <span class="text-accent mt-1">💬</span>
               <div>
-                <p class="font-medium">Telegram: @luludreaBot</p>
-                <p class="text-xs text-muted">Discutez avec Dréa</p>
+                <p class="font-medium"><a href="https://t.me/luludreaBot" class="hover:underline">Telegram : @luludreaBot</a></p>
+                <p class="text-xs text-muted">Discutez avec Dréa, mon assistante IA</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
               <span class="text-accent mt-1">📱</span>
               <div>
-                <p class="font-medium">WhatsApp: +229 64 03 59 63</p>
-                <p class="text-xs text-muted">Discutez sur WhatsApp</p>
+                <p class="font-medium"><a href="https://wa.me/22964035963" class="hover:underline">WhatsApp de Dréa</a></p>
+                <p class="text-xs text-muted">La même assistante, sur WhatsApp</p>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="relative">
-          <form class="card card-hover p-8 md:p-12 max-w-md" id="contactForm">
-            <h3 class="text-xl font-bold mb-6">Message</h3>
-            <div class="space-y-4">
-              <div>
-                <label class="block text-sm text-muted mb-2">Nom</label>
-                <input type="text" placeholder="Votre nom" required class="w-full px-4 py-3 bg-[var(--card)] border border-[var(--border)] rounded text-focused outline-none focus:border-[var(--accent)] transition-colors">
-              </div>
-              <div>
-                <label class="block text-sm text-muted mb-2">Email</label>
-                <input type="email" placeholder="votre@email.com" required class="w-full px-4 py-3 bg-[var(--card)] border border-[var(--border)] rounded text-focused outline-none focus:border-[var(--accent)] transition-colors">
-              </div>
-              <div>
-                <label class="block text-sm text-muted mb-2">Sujet</label>
-                <input type="text" placeholder="Sujet" required class="w-full px-4 py-3 bg-[var(--card)] border border-[var(--border)] rounded text-focused outline-none focus:border-[var(--accent)] transition-colors">
-              </div>
-              <div>
-                <label class="block text-sm text-muted mb-2">Message</label>
-                <textarea rows="4" placeholder="Votre message..." required class="w-full px-4 py-3 bg-[var(--card)] border border-[var(--border)] rounded text-focused outline-none focus:border-[var(--accent)] transition-colors resize-none"></textarea>
-              </div>
-            </div>
-            <button type="submit" class="btn-accent w-full mt-6">Envoyer</button>
-          </form>
+        <div class="card p-8 md:p-12 text-center">
+          <h3 class="text-xl font-bold mb-6">Un projet en tête ?</h3>
+          <a href="mailto:topanoulucio@gmail.com?subject=Projet" class="btn-accent inline-block">Écrire à Ludel</a>
         </div>
       </div>
     </div>
@@ -467,7 +429,7 @@
   <footer class="py-12 md:py-16 border-t border-border text-center">
     <div class="max-w-7xl mx-auto px-6">
       <p class="text-muted text-sm">
-        Portfolio créé avec inspiration du README LostedGhost &copy; 2024 Ludel TOPANOU
+        &copy; 2026 Ludel TOPANOU
       </p>
       <div class="mt-4 flex justify-center gap-6">
         <a href="https://www.graciotopanou.online/" class="text-muted hover:text-accent transition-colors" target="_blank" rel="noopener">
@@ -494,30 +456,7 @@
 
     revealElements.forEach(el => revealObserver.observe(el));
 
-    // Mobile nav toggle
-    const nav = document.querySelector('nav');
-    const hamburger = document.createElement('button');
-    hamburger.className = 'md:hidden w-10 h-10 flex items-center justify-center text-accent';
-    hamburger.innerHTML = '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="3" cy="6" r="2"/><circle cx="3" cy="12" r="2"/><circle cx="3" cy="18" r="2"/><circle cx="15" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="15" cy="18" r="2"/></svg>';
-    hamburger.addEventListener('click', () => {
-      nav.classList.toggle('md:block');
-      nav.classList.toggle('md:hidden');
-    });
-    document.querySelector('nav > div').prepend(hamburger);
 
-    // Form submission
-    const form = document.getElementById('contactForm');
-    if (form) {
-      form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const btn = form.querySelector('button[type="submit"]');
-        btn.textContent = 'Message envoyé !';
-        setTimeout(() => {
-          btn.textContent = 'Envoyer';
-          form.reset();
-        }, 3000);
-      });
-    }
   </script>
 </body>
 </html>
